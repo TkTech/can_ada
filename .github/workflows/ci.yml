@@ -111,7 +111,7 @@ jobs:
       - name: Build & test wheels
         uses: pypa/cibuildwheel@v4.3.5
         env:
-          CIBW_ARCHS_LINUX: auto aarch64 ppc64le s390x
+          CIBW_ARCHS_LINUX: auto aarch64 ppc64le s390x riscv64
           CIBW_ARCHS_MACOS: x86_64 arm64 universal2
           CIBW_BUILD: "${{ matrix.py }}-*"
           CIBW_TEST_REQUIRES: pytest
